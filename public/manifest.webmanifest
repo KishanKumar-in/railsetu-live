@@ -1,0 +1,24 @@
+{
+  "name": "RailSetu Live",
+  "short_name": "RailSetu",
+  "description": "A transparent waitlist confirmation predictor, alternate-boarding finder, split-ticket planner, class comparison and Tatkal countdown for Indian train travel. Demo data only.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#7B1E2B",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["travel", "utilities"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Predictor", "short_name": "Predictor", "url": "/#predictor" },
+    { "name": "60-second guided demo", "short_name": "Demo", "url": "/demo" }
+  ]
+}
